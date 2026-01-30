@@ -40,7 +40,7 @@ public class Main {
                 }
 
             }
-//Creamos este mapa para guardar el nombre y notas medias
+            //Creamos este mapa para guardar el nombre y notas medias
             Map<String, Double> notasFinales = new HashMap<>();
 
             //Recorremos este mapa para hacer la suma de notas para luego calcular la media
@@ -52,12 +52,12 @@ public class Main {
                 for (Double Nota : notas) {
                     suma += Nota;
                 }
-//Calculamos la media
+                //Calculamos la media
                 media = suma / notas.size();
                 notasFinales.put(nombre, media);
 
             }
-//Aquí ponemos los alumnos con nota aprobada
+            //Aquí ponemos los alumnos con nota aprobada
             System.out.println("Alumnos con la nota aprobada");
             for (var entrada : notasFinales.entrySet()) {
                 Double NotaActual = entrada.getValue();
@@ -74,7 +74,6 @@ public class Main {
                 System.out.println(entrada.getKey() + " -> " + entrada.getValue());
             }
 
-            //Creamos la variable notamaxima
 
             //Ponemos que la nota maxima sea de la lista el primero y que consiga el valor
             notamaxima = listaRanking.getFirst().getValue();
@@ -82,7 +81,7 @@ public class Main {
         } catch (IOException e) {
             throw new RuntimeException(e);
         }
-//Pedimos el nombre del archivo donde guardamos el dato
+        //Pedimos el nombre del archivo donde guardamos el dato
         System.out.println("¿Como quieres llamar al archivo donde guardar los datos?");
         String archivo = sc.nextLine();
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(archivo))) {
