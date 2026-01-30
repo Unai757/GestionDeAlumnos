@@ -11,7 +11,7 @@ public class Main {
 
 
         double notamaxima;
-        double media = 0;
+        double media;
         try (BufferedReader reader = new BufferedReader(new FileReader("alumnos.txt"))) {
             String linea;
 
